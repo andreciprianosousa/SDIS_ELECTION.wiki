@@ -1,11 +1,12 @@
 # Welcome to the SDIS_ELECTION wiki!
 
-## State of the project - research
-* Static Implementation
+## State of the project - research for 1ºst phase implementation
+* 1ºst Phase - Static Implementation
   * Implement communication -> Broadcast, Multicast
-  * Implement nodes with all details + GPS?
+  * Implement nodes with all details
   * Simulate with receive (and transmit?) errors
   * Apply algorithm elections-opt and all the details
+* 2ºnd Phase - Adding mobile nodes and visual representations of the connections and nodes
 
 ## Helpful Links!
 * Multicast Java API
