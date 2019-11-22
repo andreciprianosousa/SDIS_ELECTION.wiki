@@ -4,7 +4,7 @@
 * Static Implementation
   * Implement communication -> Broadcast, Multicast
   * Implement nodes with all details + GPS?
-  * Simulate with errors
+  * Simulate with receive (and transmit?) errors
   * Apply algorithm elections-opt and all the details
 
 ## Helpful Links!
