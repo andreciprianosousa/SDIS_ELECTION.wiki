@@ -7,6 +7,7 @@
   * Simulate with receive (and transmit?) errors
   * Apply algorithm elections-opt and all the details
 * 2ºnd Phase - Adding mobile nodes and visual representations of the connections and nodes
+  * To be discussed
 
 ## Helpful Links!
 * Multicast Java API
