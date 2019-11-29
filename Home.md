@@ -2,7 +2,7 @@
 
 ## State of the project - research for 1ºst phase implementation
 * 1ºst Phase - Static Implementation
-  * Implement communication -> Broadcast, Multicast
+  * Implement communication -> Multicast
   * Implement nodes with all details
   * Simulate with receive (and transmit?) errors
   * Apply algorithm elections-opt and all the details
