@@ -21,4 +21,5 @@ https://www.overleaf.com/3148845178smgmzdppyvkh
 * Ad-hoc Routing Java
   * https://github.com/inet-framework/inet/blob/master/doc/src/users-guide/ch-adhoc-routing.rst
 
-
+* Run Eclipse with arguments
+  * https://stackoverflow.com/questions/373328/invoking-java-main-method-with-parameters-from-eclipse
