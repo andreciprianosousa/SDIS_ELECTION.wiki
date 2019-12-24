@@ -4,14 +4,9 @@
 
 https://www.overleaf.com/3148845178smgmzdppyvkh
 
-## State of the project - research for 1ºst phase implementation
-* 1ºst Phase - Static Implementation
-  * Implement communication -> Multicast
-  * Implement nodes with all details
-  * Simulate with receive (and transmit?) errors
-  * Apply algorithm elections-opt and all the details
-* 2ºnd Phase - Adding mobile nodes and visual representations of the connections and nodes
-  * To be discussed
+## Tests
+
+
 
 ## Helpful Links!
 * Multicast Java API
